@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment
+.env
+
+# Node
+node_modules/
+.next/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database & Uploads
+*.db
+uploads/
+backend/uploads/
+
+# Models (optional if large)
+models/
+
+# Jupyter
+.ipynb_checkpoints/
